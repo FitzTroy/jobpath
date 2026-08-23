@@ -5,9 +5,9 @@ import shutil
 import unittest
 from pathlib import Path
 
-from app.catalog import COMPETENCY_ORDER, build_career_ladder_entries, build_career_profiles
-from app.service import RecommendationMlService
-from app.training_dataset import (
+from app.inference.recommendation_service import RecommendationMlService
+from app.services.catalog import COMPETENCY_ORDER, build_career_ladder_entries, build_career_profiles
+from app.training.dataset import (
     TrainingSample,
     build_synthetic_dataset,
     build_synthetic_profile_rows,
@@ -15,8 +15,8 @@ from app.training_dataset import (
     load_dataset_from_file,
     load_or_build_training_dataset,
 )
-from app.training_models import build_hard_validation_subset, predict_ensemble_probabilities, train_ensemble_models
-from app.training_service import train_and_persist_recommendation_model
+from app.training.models import build_hard_validation_subset, predict_ensemble_probabilities, train_ensemble_models
+from app.training.service import train_and_persist_recommendation_model
 from scripts.export_visualization_data import export_visualization_data
 
 try:

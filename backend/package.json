@@ -9,7 +9,7 @@
     "postinstall": "npm run build",
     "start": "node dist/server.js",
     "export:questions": "node --loader ts-node/esm scripts/export-assessment-questions.ts",
-    "test": "node --test --loader ts-node/esm src/controllers/users.controller.test.ts src/controllers/recommendations.controller.test.ts src/controllers/assessmentResults.controller.test.ts src/recommendation/cvAnalyzer.test.ts src/recommendation/service.test.ts"
+    "test": "node --test --loader ts-node/esm src/modules/auth/users.controller.test.ts src/modules/recommendations/recommendations.controller.test.ts src/modules/assessments/assessmentResults.controller.test.ts src/modules/recommendations/cvAnalyzer.test.ts src/modules/recommendations/service.test.ts"
   },
   "keywords": [],
   "author": "",

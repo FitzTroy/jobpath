@@ -3,15 +3,15 @@ import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
 import connectDB from "./config/db.js";
-import careersRoutes from "./routes/careers.routes.js";
-import enablingSkillsRoutes from "./routes/enablingSkills.routes.js";
-import functionalSkillsRoutes from "./routes/functionalSkills.routes.js";
-import pqfLevelsRoutes from "./routes/pqfLevels.routes.js";
-import proficiencyLevelsRoutes from "./routes/proficiencyLevels.routes.js";
-import recommendationsRoutes from "./routes/recommendations.routes.js";
-import assessmentResultsRoutes from "./routes/assessmentResults.routes.js";
-import usersRoutes from "./routes/users.routes.js";
-import { recommendationService } from "./recommendation/service.js";
+import assessmentResultsRoutes from "./modules/assessments/assessmentResults.routes.js";
+import usersRoutes from "./modules/auth/users.routes.js";
+import careersRoutes from "./modules/careers/careers.routes.js";
+import recommendationsRoutes from "./modules/recommendations/recommendations.routes.js";
+import { recommendationService } from "./modules/recommendations/service.js";
+import enablingSkillsRoutes from "./modules/skills/enablingSkills.routes.js";
+import functionalSkillsRoutes from "./modules/skills/functionalSkills.routes.js";
+import pqfLevelsRoutes from "./modules/skills/pqfLevels.routes.js";
+import proficiencyLevelsRoutes from "./modules/skills/proficiencyLevels.routes.js";
 
 dotenv.config();
 

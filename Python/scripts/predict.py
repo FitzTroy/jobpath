@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from app.service import RecommendationMlService
+from app.inference.recommendation_service import RecommendationMlService
 
 
 def parse_args() -> argparse.Namespace:
