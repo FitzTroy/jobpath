@@ -5,9 +5,9 @@ import unittest
 from pathlib import Path
 from typing import Any, Dict, cast
 
-from app.catalog import COMPETENCY_ORDER, build_career_profiles
-from app.service import RecommendationMlService
-from app.training_service import train_and_persist_recommendation_model
+from app.inference.recommendation_service import RecommendationMlService
+from app.services.catalog import COMPETENCY_ORDER, build_career_profiles
+from app.training.service import train_and_persist_recommendation_model
 
 try:
     import sklearn  # noqa: F401

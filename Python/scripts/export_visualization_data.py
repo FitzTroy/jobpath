@@ -14,14 +14,14 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from app.catalog import (
+from app.services.catalog import (
     COMPETENCY_LABELS,
     COMPETENCY_ORDER,
     build_career_ladder_entries,
     build_career_profiles,
 )
-from app.training_dataset import load_or_build_training_dataset
-from app.training_models import build_hard_validation_subset, split_samples
+from app.training.dataset import load_or_build_training_dataset
+from app.training.models import build_hard_validation_subset, split_samples
 
 
 def parse_args() -> argparse.Namespace:

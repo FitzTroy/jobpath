@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from app.training_service import train_and_persist_recommendation_model
+from app.training.service import train_and_persist_recommendation_model
 
 
 def ensure_training_dependencies() -> None:
