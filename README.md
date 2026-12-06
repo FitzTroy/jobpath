@@ -17,6 +17,10 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white)
 
+<br>
+
+<img src="docs/images/jobpath-home.png" alt="JobPath home page" width="900">
+
 </div>
 
 ---
@@ -201,6 +205,15 @@ python Python/scripts/export_visualization_data.py --out-dir artifacts/model-viz
 ```
 
 The persisted model lives at `backend/data/recommendation-model.v3.json`. See [`scripts/README.md`](scripts/README.md) for the full training, validation and export guide.
+
+## 🤖 AI-Assisted Development
+
+This repository is set up for AI coding agents:
+
+- [`AGENTS.md`](AGENTS.md) covers the architecture, commands, contracts that must not break, and the rules agents follow (used by Codex and others).
+- [`CLAUDE.md`](CLAUDE.md) imports the same rules for Claude Code, so there is one source of truth.
+
+AI agents speed up the work, but every change still goes through type checks, tests and human review.
 
 ## 🤝 Contributing
 
